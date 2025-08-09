@@ -1,0 +1,4 @@
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Array.AssemblyInfoInputs.cache
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Array.AssemblyInfo.cs
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Array.csproj.CoreCompileInputs.cache

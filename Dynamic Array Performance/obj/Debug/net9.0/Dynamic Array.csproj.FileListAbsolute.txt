@@ -1,0 +1,14 @@
+C:\Users\aspire3\OneDrive\Documents\Array\bin\Debug\net9.0\Dynamic Array.exe
+C:\Users\aspire3\OneDrive\Documents\Array\bin\Debug\net9.0\Dynamic Array.deps.json
+C:\Users\aspire3\OneDrive\Documents\Array\bin\Debug\net9.0\Dynamic Array.runtimeconfig.json
+C:\Users\aspire3\OneDrive\Documents\Array\bin\Debug\net9.0\Dynamic Array.dll
+C:\Users\aspire3\OneDrive\Documents\Array\bin\Debug\net9.0\Dynamic Array.pdb
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.AssemblyInfoInputs.cache
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.AssemblyInfo.cs
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.csproj.CoreCompileInputs.cache
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.dll
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\refint\Dynamic Array.dll
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.pdb
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\Dynamic Array.genruntimeconfig.cache
+C:\Users\aspire3\OneDrive\Documents\Array\obj\Debug\net9.0\ref\Dynamic Array.dll
